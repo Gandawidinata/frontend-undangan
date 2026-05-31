@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ROOT */
+html {
+  scroll-behavior: smooth;
+}
+
+/* BODY CINEMATIC */
+body {
+  font-family: sans-serif;
+  background: #0a0a0a;
+  color: white;
+  overflow-x: hidden;
+
+  /* smoother render */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* GLOBAL */
+* {
+  box-sizing: border-box;
+}
+
+/* CINEMATIC SCROLL */
+section {
+  position: relative;
+  will-change: transform;
+}
+
+/* FLOAT PARTICLE */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+    opacity: 0.15;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+/* SWIPER PREMIUM */
+.swiper {
+  overflow: visible !important;
+}
+
+.swiper-pagination {
+  bottom: 30px !important;
+}
+
+.swiper-pagination-bullet {
+  background: #C9A24A !important;
+  opacity: 0.35;
+  width: 10px;
+  height: 10px;
+  transition: all 0.5s ease;
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+  width: 30px;
+  border-radius: 999px;
+}
+
+/* CINEMATIC FADE */
+.fade-mask {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+}
+
+/* SCROLLBAR PREMIUM */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 74, 0.4);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 162, 74, 0.7);
+}
+section {
+  position: relative;
+  margin: 0;
+  border: none;
+}
+
+body {
+  overflow-x: hidden;
+  background: #0a0a0a;
+}
